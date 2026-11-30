@@ -161,3 +161,31 @@ mobileSections.forEach(item => activeSectionObserver.observe(item.section));
     if (e.key === 'Escape' && lightbox.classList.contains('is-open')) close();
   });
 })();
+
+// ===== Story video sound toggle =====
+(function () {
+  const video = document.querySelector('.story-video');
+  const btn = document.querySelector('.story-sound');
+  if (!video || !btn) return;
+
+  function syncButton() {
+    const unmuted = !video.muted;
+    btn.classList.toggle('is-unmuted', unmuted);
+    btn.setAttribute('aria-pressed', String(unmuted));
+    btn.setAttribute('aria-label', unmuted ? 'Mute video' : 'Unmute video');
+    btn.textContent = unmuted ? '🔊 Sound on' : '🔇 Sound';
+  }
+
+  function toggleSound(e) {
+    e.preventDefault();
+    e.stopPropagation();
+    video.muted = !video.muted;
+    if (!video.muted) {
+      video.play().catch(function () {});
+    }
+    syncButton();
+  }
+
+  btn.addEventListener('click', toggleSound);
+  video.addEventListener('click', toggleSound);
+})();
