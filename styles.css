@@ -45,7 +45,7 @@
 .gear-camera{background-image:url('https://images.unsplash.com/photo-1700825172290-18cc42b2ef65?auto=format&fit=crop&w=300&q=78')}
 .gear-lens{background-image:url('https://images.unsplash.com/photo-1721310334458-bf790715824f?auto=format&fit=crop&w=300&q=78')}
 .gear-light{background-image:url('https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=300&q=78')}
-.gear-audio{background-image:url('https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=300&q=78')}
+.gear-audio{background-image:url('assets/gear/sound-recorder.jpg')}
 .gear-support{background-image:url('https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=300&q=78')}
 .gear-kit{background-image:url('https://images.unsplash.com/photo-1536632155857-9c7dba77c29d?auto=format&fit=crop&w=300&q=78')}
 .hero-scroll{height:300vh}
@@ -286,7 +286,7 @@
 .gear-accessories{background-image:url('assets/gear/accessories.jpg')}
 .gear-sony,.gear-canon,.gear-gimbal,.gear-drone,.gear-accessories{background-size:cover;background-repeat:no-repeat;background-color:#1a1915;background-position:center}
 .gear-lens{background-image:url('https://images.unsplash.com/photo-1617005082133-548c4dd27f35?auto=format&fit=crop&w=900&q=85')}
-.gear-audio{background-image:url('https://images.unsplash.com/photo-1590602847861-f357a9332bbc?auto=format&fit=crop&w=900&q=85')}
+.gear-audio{background-image:url('assets/gear/sound-recorder.jpg')}
 .rental-info{display:flex;flex:1;flex-direction:column;align-items:flex-start;padding:17px 18px 18px}
 .rental-info>small{color:var(--gold);font-size:8px;letter-spacing:.16em}
 .rental-info>strong{font:500 clamp(19px,2vw,24px)/1.2 var(--serif);margin-top:8px}
