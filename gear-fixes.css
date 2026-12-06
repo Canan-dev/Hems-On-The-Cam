@@ -396,12 +396,12 @@
 
 .package-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 24px;
   align-items: stretch;
 }
 
-@media (max-width: 980px) {
+@media (max-width: 1120px) {
   .package-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -461,6 +461,11 @@
 .package-gold {
   background-image: linear-gradient(180deg, transparent 55%, rgba(14, 13, 11, .7)), url('assets/package-gold.jpg');
   background-position: center 15%;
+}
+
+.package-dimand {
+  background-image: linear-gradient(180deg, transparent 55%, rgba(14, 13, 11, .7)), url('assets/package-dimand.jpg');
+  background-position: center 18%;
 }
 
 .package-platinum {
